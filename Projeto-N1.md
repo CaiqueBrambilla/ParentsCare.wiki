@@ -1,7 +1,7 @@
 Arthur Nakaya - 42111201 | 
 Caique Brambilla - 42139600 |                                                          
 Matheus Fernandes - 42139694 | 
-Pedro Basic - 
+Pedro Basic - 42037913
 
 1 - Parents Care 
 
