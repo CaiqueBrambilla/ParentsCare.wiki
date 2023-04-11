@@ -1,3 +1,8 @@
+Arthur Nakaya - 42111201
+Caique Brambilla - 42139600                                                         
+Matheus Fernandes - 42139694
+Pedro Basic - 
+
 1 - Parents Care 
 
 2 - Encontrar pessoas que tem como sua especialidade cuidar de idosos necessitados. 
@@ -10,7 +15,7 @@
 
 6 -  Eficácia - O propósito principal é achar um(a) cuidador(a) para pessoas idosas necessitadas.
 
-     Eficiência - Deverá estar com internet, localização ativa, para que possa localizar cuidadores proximos a sua região 
+     Eficiência - Deverá estar com internet, localização ativa, para que possa localizar cuidadores próximos a sua região 
 
      Segurança - O sistema deverá verificar o RG no cadastro do cuidador, para verificar se a foto do RG bate com a foto que irá pedir de seu rosto no momento do cadastro do perfil, trazendo uma maior segurança, caso ocorra algum transtorno, as devidas medidas serão tomadas
 
